@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Printera Lietotāja Rokasgrāmata | 4. Grupa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="badge">4. Grupa — Praktiskā daļa</div>
+            <h1>3D Printera Lietotāja<br>Rokasgrāmata</h1>
+            <p class="subtitle">Vienkārša instrukcija iesācējam — no idejas līdz gatavam objektam</p>
+            <div class="hero-meta">
+                <span class="meta-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    2026. gada 27. marts
+                </span>
+                <span class="meta-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    Autori: Stas & Stefans
+                </span>
+            </div>
+            <a href="#merkis" class="cta-button">Sākt lasīt ↓</a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky-nav" id="stickyNav">
+        <div class="nav-container">
+            <span class="nav-logo">🖨️ 3D Rokasgrāmata</span>
+            <ul class="nav-links">
+                <li><a href="#merkis">Mērķis</a></li>
+                <li><a href="#kas-ir-3d">Kas ir 3D?</a></li>
+                <li><a href="#soli">Soļi</a></li>
+                <li><a href="#drosiba">Drošība</a></li>
+                <li><a href="#materiali">Materiāli</a></li>
+                <li><a href="#vardnica">Vārdnīca</a></li>
+                <li><a href="#riciba">Rīcība</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="content">
+
+        <!-- Mērķis -->
+        <section id="merkis" class="section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>Mērķis</h2>
+            </div>
+            <div class="card highlight-card">
+                <p>Šīs rokasgrāmatas mērķis ir <strong>iepazīstināt iesācējus ar 3D printēšanas pamatiem</strong> — vienkāršā un saprotamā valodā paskaidrot, kas ir 3D printeris, kā tas darbojas, kādus materiālus izmanto un kā droši veikt savu pirmo 3D izdruku.</p>
+                <p>Informācija apkopota, balstoties uz RTU Dizaina fabrikas, Latvijas Vikipēdijas un darba drošības materiāliem (stradavesels.lv).</p>
+            </div>
+        </section>
+
+        <!-- Kas ir 3D drukāšana -->
+        <section id="kas-ir-3d" class="section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>Kas ir 3D drukāšana?</h2>
+            </div>
+
+            <div class="two-col">
+                <div class="card">
+                    <div class="card-icon">🔍</div>
+                    <h3>Definīcija</h3>
+                    <p>3D drukāšana (jeb <em>pievienojošā ražošana</em>) ir process, kurā no digitāla 3D modeļa tiek izveidots reāls, aptaustāms objekts. Printeris objektu veido <strong>slāni pa slānim</strong> — katrs slānis ir plāns materiāla klājums, kas kopā veido gatavo formu.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Kā tas strādā?</h3>
+                    <p>Populārākā metode skolās ir <strong>FDM</strong> (Fused Deposition Modeling) — printeris izkausē plastmasas diegu (filamentu) un caur karstu sprauslu uzklāj to slāņos uz platformas. Katrs slānis sacietē, un tā pakāpeniski veidojas gatavais objekts.</p>
+                </div>
+            </div>
+
+            <div class="card info-card">
+                <h3>📅 Īsa 3D drukāšanas vēsture</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="year">1983</span>
+                        <p>Čaks Halls izgudroja stereolitogrāfiju — pirmo 3D drukāšanas tehnoloģiju.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">1986</span>
+                        <p>Izveidots uzņēmums 3D Systems un .STL faila formāts.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2006</span>
+                        <p>SLS tehnoloģiju sāk izmantot protēžu un detaļu ražošanā.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2009</span>
+                        <p>Tirgū parādās pirmie "dari pats" (DIY) 3D printeru komplekti.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">Šodien</span>
+                        <p>3D printeri pieejami skolās, RTU Dizaina fabrikā un pat mājās!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>🌐 Kur 3D printerus izmanto?</h3>
+                <div class="use-cases">
+                    <div class="use-case">
+                        <span class="use-icon">🏭</span>
+                        <strong>Ražošana</strong>
+                        <p>Prototipu izgatavošana, detaļu testēšana</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">🏥</span>
+                        <strong>Medicīna</strong>
+                        <p>Protēzes, zobu implanti, orgānu modeļi</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">🎨</span>
+                        <strong>Dizains</strong>
+                        <p>Mākslas objekti, arhitektūras modeļi</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">📱</span>
+                        <strong>Elektronika</strong>
+                        <p>Korpusi, detaļu remonts, palaišanas pogas</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">🎓</span>
+                        <strong>Izglītība</strong>
+                        <p>RTU Dizaina fabrikas «theLAB» darbnīcas</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">🔬</span>
+                        <strong>Pētniecība</strong>
+                        <p>Jaunu formu un tehnoloģiju izpēte</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Soļi -->
+        <section id="soli" class="section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>Soļi: Kā izdrukāt savu pirmo 3D objektu</h2>
+            </div>
+
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Izveido vai lejupielādē 3D modeli</h3>
+                        <p>Izmanto <strong>Tinkercad</strong> (bezmaksas, iesācējiem draudzīga programma) vai lejupielādē gatavu modeli no <strong>Thingiverse.com</strong>. Fails parasti ir <code>.STL</code> formātā.</p>
+                        <div class="step-tip">💡 <strong>Padoms:</strong> Sāc ar vienkāršu objektu — piemēram, atslēgu piekariņu vai telefona turētāju.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Sagatavo modeli drukāšanai (Slicing)</h3>
+                        <p>Atver savu <code>.STL</code> failu programmā <strong>Cura</strong> vai <strong>PrusaSlicer</strong>. Šī programma "sagriezīs" modeli plānos slāņos un izveidos instrukciju failu (<code>.gcode</code>), ko printeris sapratīs.</p>
+                        <div class="step-tip">⚙️ <strong>Iestati:</strong> Slāņa biezums 0.2mm (standarta kvalitāte), aizpildījums 20% (pietiek vairumam objektu).</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Sagatavo printeri</h3>
+                        <p>Ievieto <strong>filamentu</strong> (plastmasas diegu) printerī. Pārliecinies, ka drukāšanas platforma ir <strong>līdzena</strong> (kalibrēta). Uzsildī sprauslu un platformu līdz vajadzīgajai temperatūrai.</p>
+                        <div class="step-tip">🌡️ <strong>Temperatūra PLA materiālam:</strong> Sprausla — 200°C, platforma — 60°C.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Sāc drukāšanu</h3>
+                        <p>Ielādē <code>.gcode</code> failu printerī (ar SD karti vai USB). Nospied <strong>"Print"</strong> un vēro, kā printeris sāk veidot objektu slāni pa slānim!</p>
+                        <div class="step-tip">⏱️ <strong>Laiks:</strong> Neliels objekts var aizņemt 30 min–2 stundas, lielāks — pat 10+ stundas.</div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Noņem un apstrādā objektu</h3>
+                        <p>Kad druka pabeigta, <strong>pagaidi</strong>, līdz objekts un platforma atdziest. Uzmanīgi noņem objektu. Ja nepieciešams, noņem atbalsta struktūras un noslīpē virsmu.</p>
+                        <div class="step-tip">⚠️ <strong>Svarīgi:</strong> Neaiztiec sprauslu — tā ir ļoti karsta (200°C+)!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Drošības noteikumi -->
+        <section id="drosiba" class="section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>Drošības noteikumi</h2>
+            </div>
+            <p class="section-intro">Balstoties uz <em>stradavesels.lv</em> informāciju — 3D drukāšana var būt droša, ja ievēro šos noteikumus:</p>
+
+            <div class="safety-grid">
+                <div class="safety-card danger">
+                    <div class="safety-icon">🔥</div>
+                    <h3>Apdegšanas risks</h3>
+                    <p>Sprausla sakarst līdz <strong>200–250°C</strong>. Nekad nepieskarties printerim darbības laikā. Pagaidi, līdz atdziest!</p>
+                </div>
+                <div class="safety-card warning">
+                    <div class="safety-icon">💨</div>
+                    <h3>Ventilācija</h3>
+                    <p>Drukāšanas laikā izdalās <strong>gaistošās vielas</strong>. Vienmēr nodrošini labu ventilāciju telpā vai izmanto printeri ar slēgtu korpusu.</p>
+                </div>
+                <div class="safety-card warning">
+                    <div class="safety-icon">👁️</div>
+                    <h3>Uzraudzība</h3>
+                    <p><strong>Neatstāj printeri bez uzraudzības</strong> — nepareizi novietots printeris var izraisīt ugunsgrēku (pēc stradavesels.lv datiem).</p>
+                </div>
+                <div class="safety-card info">
+                    <div class="safety-icon">🧤</div>
+                    <h3>Aizsardzības līdzekļi</h3>
+                    <p>Veicot izdruku apstrādi (slīpēšanu, tīrīšanu), lieto <strong>aizsargcimdus un aizsargbrilles</strong>.</p>
+                </div>
+                <div class="safety-card info">
+                    <div class="safety-icon">📦</div>
+                    <h3>Materiālu glabāšana</h3>
+                    <p>Filamenta ruļļus glabā <strong>sausā vietā</strong>, noslēgtā iepakojumā. Mitrums pasliktina drukas kvalitāti.</p>
+                </div>
+                <div class="safety-card danger">
+                    <div class="safety-icon">⚡</div>
+                    <h3>Elektrība</h3>
+                    <p>Nepieļauj ūdeni blakus printerim. Izmanto tikai <strong>oriģinālo strāvas padevi</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Materiāli -->
+        <section id="materiali" class="section">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>Populārākie materiāli</h2>
+            </div>
+            <p class="section-intro">Skolās visbiežāk izmanto FDM printerus ar šādiem filamentiem:</p>
+
+            <div class="materials-table-wrapper">
+                <table class="materials-table">
+                    <thead>
+                        <tr>
+                            <th>Materiāls</th>
+                            <th>Kas tas ir?</th>
+                            <th>Temperatūra</th>
+                            <th>Plussi ✅</th>
+                            <th>Mīnusi ❌</th>
+                            <th>Labākais lietojums</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="material-pla">
+                            <td><strong>PLA</strong></td>
+                            <td>Bioloģiskas izcelsmes plastmasa (no kukurūzas, cukurbietēm)</td>
+                            <td>~200°C</td>
+                            <td>Viegli drukāt, mazāk toksisks, nav nepieciešama karstā platforma</td>
+                            <td>Trausls, nesaglabā formu karstumā</td>
+                            <td>⭐ <strong>Labākais iesācējiem!</strong> Skolas projekti, dekorācijas</td>
+                        </tr>
+                        <tr class="material-abs">
+                            <td><strong>ABS</strong></td>
+                            <td>Naftas bāzes plastmasa (kā LEGO klucīši)</td>
+                            <td>~230°C</td>
+                            <td>Izturīgs, elastīgs, var slīpēt ar acetonu</td>
+                            <td>Izdala kaitīgus tvaikus, vajag ventilāciju</td>
+                            <td>Mehāniskas detaļas, korpusi</td>
+                        </tr>
+                        <tr class="material-petg">
+                            <td><strong>PETG</strong></td>
+                            <td>Poliestera plastmasa (līdzīga pudelēm)</td>
+                            <td>~240°C</td>
+                            <td>Labs starp PLA un ABS, izturīgs un elastīgs</td>
+                            <td>Var vilkties drukas laikā</td>
+                            <td>Funkcionālas detaļas, kas prasa izturību</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card recommend-card">
+                <h3>🏫 Mūsu ieteikums skolēniem</h3>
+                <p>Sāciet ar <strong>PLA materiālu</strong> — tas ir visvieglāk apstrādājams, vismazāk toksisks un ideāli piemērots mācībām. To arī izmanto RTU Dizaina fabrikas «theLAB» darbnīcās iesācēju apmācībās.</p>
+            </div>
+        </section>
+
+        <!-- Vārdnīca -->
+        <section id="vardnica" class="section">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2>Vārdnīca</h2>
+            </div>
+            <p class="section-intro">Šeit ir svarīgākie termini, kas tev noderēs:</p>
+
+            <div class="glossary-grid">
+                <div class="glossary-item">
+                    <dt>FDM <span class="glossary-en">(Fused Deposition Modeling)</span></dt>
+                    <dd>Populārākā 3D drukāšanas metode — plastmasas diegu izkausē un uzklāj slāņos.</dd>
+                </div>
+                <div class="glossary-item">
+                    <dt>Filaments</dt>
+                    <dd>Plastmasas diegs (parasti 1.75mm biezumā), ko ievieto printerī kā "tinti".</dd>
+                </div>
+                <div class="glossary-item">
+                    <dt>STL fails</dt>
+                    <dd>Standarta 3D modeļa faila formāts, ko saprot visi 3D printeri.</dd>
+                </div>
+                <div class="glossary-item">
+                    <dt>Slicing <span class="glossary-en">(slāņošana)</span></dt>
+                    <dd>Process, kurā 3D modeli "sagriež" plānos slāņos un pārvērš printera instrukcijās (G-code).</dd>
+                </div>
+                <div class="glossary-item">
+                    <dt>G-code</dt>
+                    <dd>Instrukciju fails, ko printeris lasa — norāda, kur pārvietoties, cik materiāla uzklāt.</dd>
+                </div>
+                <div class="glossary-item">
+                    <dt>Kalibrēšana</dt>
+                    <dd>Platformas līmeņošana, lai pirmais slānis pieliktu vienmērīgi un drukas kvalitāte būtu laba.</dd>
+                </div>
+                <div class="glossary-item">
+                    <dt>Sprausla <span class="glossary-en">(Nozzle)</span></dt>
+                    <dd>Uzkarsēta metāla detaļa, caur kuru izplūst izkausētais filaments.</dd>
+                </div>
+                <div class="glossary-item">
+                    <dt>Pievienojošā ražošana <span class="glossary-en">(Additive Manufacturing)</span></dt>
+                    <dd>3D drukāšanas oficiālais nosaukums — objektu veido, pievienojot materiālu, nevis nogriežot.</dd>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mērķauditorija -->
+        <section id="auditorija" class="section">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2>Mērķauditorija</h2>
+            </div>
+            <div class="card audience-card">
+                <div class="audience-list">
+                    <div class="audience-item">
+                        <span class="audience-icon">🧑‍🎓</span>
+                        <div>
+                            <strong>Skolēni (7.–12. klase)</strong>
+                            <p>Kas vēlas iemācīties 3D printēšanas pamatus tehnoloģiju vai fizikas stundās.</p>
+                        </div>
+                    </div>
+                    <div class="audience-item">
+                        <span class="audience-icon">👨‍🏫</span>
+                        <div>
+                            <strong>Skolotāji</strong>
+                            <p>Kas meklē vienkāršu instrukciju, lai ieviestu 3D drukāšanu klasē.</p>
+                        </div>
+                    </div>
+                    <div class="audience-item">
+                        <span class="audience-icon">🔰</span>
+                        <div>
+                            <strong>Pilnīgi iesācēji</strong>
+                            <p>Jebkurš, kas nekad nav izmantojis 3D printeri un vēlas sākt.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rīcība -->
+        <section id="riciba" class="section">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2>Ko darīt tālāk?</h2>
+            </div>
+
+            <div class="action-cards">
+                <div class="action-card">
+                    <span class="action-number">①</span>
+                    <h3>Pamēģini Tinkercad</h3>
+                    <p>Izveido bezmaksas kontu un uzmodelē savu pirmo 3D objektu!</p>
+                    <a href="https://www.tinkercad.com/" target="_blank" class="action-link">Atver Tinkercad →</a>
+                </div>
+                <div class="action-card">
+                    <span class="action-number">②</span>
+                    <h3>Lejupielādē Cura</h3>
+                    <p>Instalē bezmaksas slicing programmu, lai sagatavotu failus printerim.</p>
+                    <a href="https://ultimaker.com/software/ultimaker-cura" target="_blank" class="action-link">Lejupielādē Cura →</a>
+                </div>
+                <div class="action-card">
+                    <span class="action-number">③</span>
+                    <h3>Apmeklē RTU Dizaina fabriku</h3>
+                    <p>RTU «theLAB» darbnīcā var izmēģināt 3D printēšanu ar mentoru palīdzību.</p>
+                    <a href="https://www.rtu.lv/lv/inovacijas/dizaina-fabrika" target="_blank" class="action-link">Uzzini vairāk →</a>
+                </div>
+                <div class="action-card">
+                    <span class="action-number">④</span>
+                    <h3>Izpēti Thingiverse</h3>
+                    <p>Lejupielādē gatavus 3D modeļus bezmaksas un drukā tos!</p>
+                    <a href="https://www.thingiverse.com/" target="_blank" class="action-link">Atver Thingiverse →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Avoti -->
+        <section id="avoti" class="section">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2>Izmantotie avoti</h2>
+            </div>
+            <div class="sources-list">
+                <div class="source-item">
+                    <span class="source-num">1</span>
+                    <div>
+                        <strong>RTU Dizaina fabrika</strong> — informācija par «theLAB» darbnīcām un 3D printēšanas iespējām.<br>
+                        <a href="https://www.rtu.lv/lv/inovacijas/dizaina-fabrika" target="_blank">rtu.lv/lv/inovacijas/dizaina-fabrika</a>
+                    </div>
+                </div>
+                <div class="source-item">
+                    <span class="source-num">2</span>
+                    <div>
+                        <strong>"3D drukāšana — svarīgākie darba vides aspekti"</strong> — drošības informācija.<br>
+                        <a href="https://stradavesels.lv/Uploads/2018/12/28/365_2018_Info_riski_stradajot_ar_3D.pdf" target="_blank">stradavesels.lv</a>
+                    </div>
+                </div>
+                <div class="source-item">
+                    <span class="source-num">3</span>
+                    <div>
+                        <strong>Vikipēdija — 3D drukāšana</strong> — vispārīga informācija un vēsture.<br>
+                        <a href="https://lv.wikipedia.org/wiki/3D_druk%C4%81%C5%A1ana" target="_blank">lv.wikipedia.org</a>
+                    </div>
+                </div>
+                <div class="source-item">
+                    <span class="source-num">4</span>
+                    <div>
+                        <strong>3D drukas rokasgrāmata</strong> — materiālu salīdzinājums un FDM pamati.<br>
+                        <a href="https://3d.bbt.lv/" target="_blank">3d.bbt.lv</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <h3>4. Grupa: "Instrukcija 3D printerim"</h3>
+                <p>Autori: <strong>Stas & Stefans</strong> | 2026. gada 27. marts</p>
+                <p class="footer-note">Praktiskā daļa — Skolēnu dokuments par 3D printēšanas pamatiem</p>
+            </div>
+            <div class="footer-bottom">
+                <p>Izveidots kā mācību projekts | Informācija apkopota no publiskiem avotiem</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
